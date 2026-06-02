@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pepecoin-psbt-cli"
+version = "0.1.0"
+description = "CLI to build and manage PSBT transactions for Pepecoin Core via RPC"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "embit>=0.8.0",
+]
+
+[project.scripts]
+pepecoin-psbt = "pepecoin_psbt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pepecoin_psbt*"]
